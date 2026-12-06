@@ -1361,25 +1361,16 @@ class SharedViewModel(
     }
 
     /**
-     * [signingCerts]: SHA-256 hex of each certificate this APK is signed with. A failed fetch leaves
-     * the app usable — it plays offline, and an unknown answer must not lock out our own users.
+     * [signingCerts]: SHA-256 hex of each certificate this APK is signed with. Unused here on
+     * purpose: this fork decides by package name alone, so a release build signed with its own
+     * key is never mistaken for a renamed copy the way the upstream F-Droid key check would.
      */
     fun checkOfficialBuild(
         packageName: String,
-        signingCerts: List<String>,
+        @Suppress("UNUSED_PARAMETER") signingCerts: List<String>,
     ) {
         if (packageName !in Config.OFFICIAL_PACKAGE_NAMES) {
             _isOfficialBuild.value = false
-            return
-        }
-        viewModelScope.launch {
-            updateRepository.getFdroidSigningKeys().collect { response ->
-                val keys = response.data
-                // No certificate read at all is an unknown answer, and unknown never blocks.
-                if (response is Resource.Success && keys != null && signingCerts.isNotEmpty() && keys.none { it in signingCerts }) {
-                    _isOfficialBuild.value = false
-                }
-            }
         }
     }
 
