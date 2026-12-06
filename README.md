@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="logo.png" width="180" alt="SimplyMusic logo">
   <h1>SimplyMusic</h1>
   A free and open-source music player for YouTube Music, for Android and Desktop.<br>
   Built with Compose Multiplatform.
