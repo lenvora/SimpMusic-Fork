@@ -1000,14 +1000,20 @@ class LocalPlaylistViewModel(
                     // added in, so its index named a different song once the playlist had been reordered.
                     val rows = localPlaylistRepository.getPlaylistRows(uiState.value.id)
                     log("ShuffleClick: uiState id ${uiState.value.id}, ${rows.size} rows")
-                    // An album row has no song to start from, so shuffle picks among the song rows.
-                    val first = rows.filter { it.songId != null }.randomOrNull()
-                    if (first == null) {
+                    val first = rows.randomOrNull()
+                    // An album row has no song of its own: shuffle picks one random track of it.
+                    val firstPlayedTrack =
+                        if (first?.isAlbumItem == true) {
+                            first.albumBrowseId?.let { albumTracks(it).randomOrNull() }
+                        } else {
+                            first?.songId?.let { songId ->
+                                songRepository.getSongById(songId).singleOrNull()?.toTrack()
+                            }
+                        }
+                    if (first == null || firstPlayedTrack == null) {
                         makeToast(getString(Res.string.playlist_is_empty))
                         return@launch
                     }
-                    val songId = first.songId ?: return@launch
-                    val firstPlayedTrack = songRepository.getSongById(songId).singleOrNull()?.toTrack() ?: return@launch
                     setQueueData(
                         QueueData.Data(
                             listTracks = arrayListOf(firstPlayedTrack),
