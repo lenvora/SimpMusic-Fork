@@ -122,9 +122,6 @@
     <string name="version">Versió</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="buy_me_a_coffee">Compra'm un cafè</string>
-    <string name="developer_blog">Blog del desenvolupador</string>
-    <string name="developer_blog_tagline">Llegir notes de desenvolupament, tutorials &amp; continguts entre bastidors</string>
     <string name="blog_promo_title">Novetats del desenvolupador</string>
     <string name="visit_blog">Visita el blog</string>
     <string name="paypal">PayPal</string>
@@ -346,7 +343,6 @@
     <string name="repeat_off">Repeteix apagat</string>
     <string name="youtube_transcript">YouTube Transcript</string>
     <string name="user_interface">Interface</string>
-    <string name="donation">If you love my work, give me a coffee</string>
     <string name="relax">Calma</string>
     <string name="sleep">Repòs</string>
     <string name="energize">Energia</string>
@@ -406,8 +402,6 @@
     <string name="give_a_star">Dona una estrella</string>
     <string name="enjoying_simpmusic">Està gaudint de SimplyMusic?</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Si està gaudint de SimplyMusic, doni-li una estrella a GitHub o deixi una ressenya a</string>
-    <string name="if_you_love_my_work_consider">"Si t'agrada el meu treball, considera"</string>
-    <string name="buying_me_a_coffee">invitar-me a un cafè.</string>
     <string name="fade_audio_effect">Efecte d'atenuació de l'àudio</string>
     <string name="disabled">Desactiva</string>
     <string name="fade_audio_effect_duration">Durada de l'efecte d'atenuació de l'àudio</string>
@@ -437,7 +431,6 @@
     <string name="your_discord_token">El teu token de Discord</string>
     <string name="can_not_be_empty">No pot estar buit</string>
     <string name="processing">Processant</string>
-    <string name="website">Lloc web</string>
     <string name="download_this_song_video_file_to_your_device">Descarrega aquesta cançó/vídeo al seu dispositiu</string>
     <string name="kill_service_on_exit">Finalitzar el servei en sortir</string>
     <string name="kill_service_on_exit_description">Atura la reproducció en segon pla en sortir de l'aplicació</string>

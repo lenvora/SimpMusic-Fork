@@ -141,10 +141,6 @@
     <string name="version">גרסה</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="follow_me_on_x">עקוב אחריי ב-X</string>
-    <string name="buy_me_a_coffee">קנה לי קפה</string>
-    <string name="developer_blog">בלוג המפתח</string>
-    <string name="developer_blog_tagline">קרא הערות מפתח, מדריכים &amp; ומאחורי-הקלעים</string>
     <string name="blog_promo_title">משהו חדש מהמפתח</string>
     <string name="blog_promo_message">השקתי את הבלוג של SimplyMusic ב-simpmusic.org - אני משתף את הסיפור מאחורי SimplyMusic, צלילות מעמיקות בטכנולוגיית מוזיקה והערות הנדסיות. קראו אותו אם אתם סקרנים ✨</string>
     <string name="visit_blog">בקרו בבלוג</string>
@@ -455,7 +451,6 @@
     <string name="theme_color_wallpaper">טפט</string>
     <string name="theme_color_custom">מותאם אישית</string>
     <string name="custom_color">צבע מותאם אישית</string>
-    <string name="donation">אם אתה אוהב את העבודה שלי, תן ​​לי קפה</string>
     <string name="relax">להירגע</string>
     <string name="sleep">שינה</string>
     <string name="energize">אנרגטי</string>
@@ -522,8 +517,6 @@
     <string name="give_a_star">סימון בכוכב</string>
     <string name="enjoying_simpmusic">נהנים מאפליקציית SimplyMusic</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">אם אתם נהנים מהשימוש ב-SimplyMusic, סמנו את SimplyMusic בכוכב ב-GitHub או השאירו חוות דעת ב</string>
-    <string name="if_you_love_my_work_consider">"אם אתם אוהבים את העבודה שלי, תשקלו "</string>
-    <string name="buying_me_a_coffee">לקנות לי קפה.</string>
     <string name="footguns_promo_title">כל מלכודת שנפלתי בה</string>
     <string name="footguns_promo_message">הפרויקט עלה לי הרבה לילות של מלכודות Kotlin ו-Compose שאף רופא לא הזהיר אותי לגביהן. כתבתי כל אחת מהן, שלא תאבדו את אותם הלילות כמוני. אם זה חסך לכם אפילו לילה אחד, סימון בכוכב יראה לי הערכה רבה.</string>
     <string name="fade_audio_effect">אפקט פייד לאודיו</string>
@@ -555,7 +548,6 @@
     <string name="your_discord_token">טוקן ה-Discord שלך</string>
     <string name="can_not_be_empty">לא יכול להיות ריק</string>
     <string name="processing">מעבד</string>
-    <string name="website">אתר</string>
     <string name="download_this_song_video_file_to_your_device">הורד את קובץ השיר/הסרטון הזה למכשיר שלך</string>
     <string name="kill_service_on_exit">עצור שירות ביציאה</string>
     <string name="kill_service_on_exit_description">עצור את ניגון השירים ברקע כאשר יוצאים מהאפליקציה</string>

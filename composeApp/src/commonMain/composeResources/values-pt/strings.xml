@@ -122,9 +122,6 @@
     <string name="version">Versão</string>
     <string name="github">GitHub</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="buy_me_a_coffee">Compre-me um café</string>
-    <string name="developer_blog">Blog do Desenvolvedor</string>
-    <string name="developer_blog_tagline">Leia notas de desenvolvimento, tutoriais &amp; nos bastidores</string>
     <string name="blog_promo_title">Algo novo do desenvolvimento</string>
     <string name="visit_blog">Visite o Blog</string>
     <string name="paypal">PayPal</string>
@@ -355,7 +352,6 @@
     <string name="theme_color">Cor do tema</string>
     <string name="theme_color_default">Padrão</string>
     <string name="theme_color_wallpaper">Papel de parede</string>
-    <string name="donation">Se curtiu o meu trabalho, me paga um café</string>
     <string name="relax">Relaxante</string>
     <string name="sleep">Suspensão</string>
     <string name="energize">Inspirar</string>
@@ -416,8 +412,6 @@
     <string name="give_a_star">Dê uma estrela</string>
     <string name="enjoying_simpmusic">Aproveitando o SimplyMusic</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Se gosta de usar o SimplyMusic, dê-nos uma estrela no GitHub ou deixe-nos uma avaliação</string>
-    <string name="if_you_love_my_work_consider">"Se aprecia o meu trabalho, considere "</string>
-    <string name="buying_me_a_coffee">compre-me um café.</string>
     <string name="fade_audio_effect">Efeito de Áudio em Fade</string>
     <string name="disabled">Desabilitar</string>
     <string name="fade_audio_effect_duration">Duração do efeito de fade no áudio (ms) (Defina como 0 para desativar)</string>
@@ -447,7 +441,6 @@
     <string name="your_discord_token">Seu Discord token</string>
     <string name="can_not_be_empty">Não pode estar vazio</string>
     <string name="processing">Processando</string>
-    <string name="website">Site</string>
     <string name="download_this_song_video_file_to_your_device">Baixar este arquivo de música/vídeo para seu dispositivo</string>
     <string name="kill_service_on_exit">Encerrar serviço ao sair</string>
     <string name="kill_service_on_exit_description">Parar reprodutor de música em segundo plano ao sair do app</string>

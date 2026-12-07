@@ -130,10 +130,6 @@
     <string name="version">Wersja</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="follow_me_on_x">Obserwuj mnie na X</string>
-    <string name="buy_me_a_coffee">Kup mi kawę</string>
-    <string name="developer_blog">Blog dewelopera</string>
-    <string name="developer_blog_tagline">Czytaj notatki deweloperów &amp; poradniki i materiały zza kulis</string>
     <string name="blog_promo_title">Nowości od dewelopera</string>
     <string name="blog_promo_message">​Właśnie wystartowałem z moim osobistym blogiem pod adresem simpmusic.org – dzielę się tam historią powstania SimplyMusic, technicznymi analizami ze świata music-tech oraz notatkami inżynieryjnymi. Zajrzyj, jeśli jesteś ciekawy ✨</string>
     <string name="visit_blog">Odwiedź blog</string>
@@ -403,7 +399,6 @@
     <string name="theme_color_wallpaper">Tapeta</string>
     <string name="theme_color_custom">Niestandardowy</string>
     <string name="custom_color">Kolor niestandardowy</string>
-    <string name="donation">Jeśli lubisz moją pracę, kup mi kawę</string>
     <string name="relax">Relaks</string>
     <string name="sleep">Sen</string>
     <string name="energize">Pobudzenie</string>
@@ -462,8 +457,6 @@
     <string name="give_a_star">Daj gwiazdkę</string>
     <string name="enjoying_simpmusic">Ciesz się SimplyMusic</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jeśli lubisz używać SimplyMusic, zostaw gwiazdkę na GitHub lub zostaw recenzję na</string>
-    <string name="if_you_love_my_work_consider">"Jeśli kochasz moją pracę, rozważ "</string>
-    <string name="buying_me_a_coffee">postawienie mi kawy.</string>
     <string name="fade_audio_effect">Efekt zanikania dźwięku</string>
     <string name="disabled">Wyłącz</string>
     <string name="fade_audio_effect_duration">Czas trwania efektu audio (ms) (Ustaw na 0 aby wyłączyć)</string>
@@ -492,7 +485,6 @@
     <string name="your_discord_token">Twój token Discord</string>
     <string name="can_not_be_empty">Nie może być puste</string>
     <string name="processing">Przetwarzane</string>
-    <string name="website">Strona</string>
     <string name="download_this_song_video_file_to_your_device">Pobierz ten plik piosenki/wideo na swoje urządzenie</string>
     <string name="kill_service_on_exit">Zabij usługę przy wyjściu</string>
     <string name="kill_service_on_exit_description">Zatrzymaj muzykę w tle podczas zamykania aplikacji</string>

@@ -138,10 +138,6 @@
     <string name="version">Version</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="follow_me_on_x">Folge mir auf X</string>
-    <string name="buy_me_a_coffee">Spendiere mir einen Kaffee</string>
-    <string name="developer_blog">Entwickler-Blog</string>
-    <string name="developer_blog_tagline">Lesen Sie Entwicklernotizen, Tutorials &amp; hinter den Kulissen</string>
     <string name="blog_promo_title">Neues vom Entwickler</string>
     <string name="blog_promo_message">Ich habe gerade den SimplyMusic-Blog unter simpmusic.org gestartet – dort erzähle ich die Geschichte hinter SimplyMusic, gehe ausführlich auf Musiktechnologie ein und teile technische Einblicke. Schaut doch mal rein, wenn ihr neugierig seid ✨</string>
     <string name="visit_blog">Blog besuchen</string>
@@ -451,7 +447,6 @@
     <string name="theme_color_wallpaper">Wallpaper</string>
     <string name="theme_color_custom">Benutzerdefiniert</string>
     <string name="custom_color">Benutzerdefinierte Farbe</string>
-    <string name="donation">Wenn du meine Arbeit magst, fühl dich frei mir einen Kaffee zu spendieren</string>
     <string name="relax">Entspannen</string>
     <string name="sleep">Schlafen</string>
     <string name="energize">Energie anziehen</string>
@@ -518,8 +513,6 @@
     <string name="give_a_star">Gebe einen Stern</string>
     <string name="enjoying_simpmusic">Spaß an SimplyMusic</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Wenn dir SimplyMusic gefällt, gib SimplyMusic einen Stern auf Github oder lasse eine Rezension da</string>
-    <string name="if_you_love_my_work_consider">"Wenn Dumeine Arbeit liebst, denk darüber nach "</string>
-    <string name="buying_me_a_coffee">Mir einen Kaffee zu kaufen.</string>
     <string name="footguns_promo_title">Jede Falle, in die ich getappt bin</string>
     <string name="footguns_promo_message">SimplyMusic hat mich viele schlaflose Nächte gekostet, in denen ich mich mit Kotlin- und Compose-Fallstricken herumgeschlagen habe, vor denen mich keine Dokumentation jemals gewarnt hatte. Ich habe jeden einzelnen davon in „kotlin-footguns“ festgehalten, damit ihr nicht dieselben schlaflosen Nächte durchmachen müsst. Wenn ich euch damit auch nur eine Nacht ersparen kann, würde mir ein Stern sehr viel bedeuten.</string>
     <string name="fade_audio_effect">Fade Audioeffekt</string>
@@ -551,7 +544,6 @@
     <string name="your_discord_token">Dein Discord-Token</string>
     <string name="can_not_be_empty">Darf nicht leer sein</string>
     <string name="processing">In Bearbeitung</string>
-    <string name="website">Webseite</string>
     <string name="download_this_song_video_file_to_your_device">Lade diese Song/Videodatei auf dein Gerät herunter</string>
     <string name="kill_service_on_exit">Dienst beim Beenden beenden</string>
     <string name="kill_service_on_exit_description">Hintergrundmusikplayer beim Beenden der App stoppen</string>

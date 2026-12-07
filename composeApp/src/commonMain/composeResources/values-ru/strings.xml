@@ -142,10 +142,6 @@
     <string name="version">Версия</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="follow_me_on_x">Следите за мной на X</string>
-    <string name="buy_me_a_coffee">Купите мне кофе</string>
-    <string name="developer_blog">Блог разработчика</string>
-    <string name="developer_blog_tagline">Читайте заметки разработчика, руководства и информацию о процессе разработки</string>
     <string name="blog_promo_title">Что-то новое из разработки</string>
     <string name="blog_promo_message">Я только что запустил свой персональный блог на simpmusic.org — поделитесь историей за SimplyMusic, музыкальными погружениями и инженерными заметками. Читайте, если интересно ✨</string>
     <string name="visit_blog">Посетить блог</string>
@@ -457,7 +453,6 @@
     <string name="theme_color_wallpaper">Обои</string>
     <string name="theme_color_custom">Пользовательский</string>
     <string name="custom_color">Пользовательский цвет</string>
-    <string name="donation">Если вам нравится моя работа — купите мне кофе</string>
     <string name="relax">Релакс</string>
     <string name="sleep">Сон</string>
     <string name="energize">Тренировка</string>
@@ -524,8 +519,6 @@
     <string name="give_a_star">Дать звезду</string>
     <string name="enjoying_simpmusic">Нравится SimplyMusic</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Если вам нравится пользоваться SimplyMusic, оцените SimplyMusic на GitHub или оставьте свой отзыв на</string>
-    <string name="if_you_love_my_work_consider">"Если вам нравится моя работа, рассмотрите "</string>
-    <string name="buying_me_a_coffee">купить мне кофе.</string>
     <string name="footguns_promo_title">Все ловушки, в которые я попал</string>
     <string name="footguns_promo_message">Я потратил много ночей, борясь с проблемами Kotlin и Compose, о которых не было написано нигде в документации, ради SimplyMusic. Я задокументировал каждую из них в kotlin-footguns, чтобы вам не пришлось тратить на эти проблемы столько же. Если это помогло сохранить хотя бы одну из ваших ночей, поставьте, пожалуйста, звезду. Я буду очень признателен.</string>
     <string name="fade_audio_effect">Эффект затухания звука</string>
@@ -557,7 +550,6 @@
     <string name="your_discord_token">Ваш Discord токен</string>
     <string name="can_not_be_empty">Не может быть пустым</string>
     <string name="processing">Обработка</string>
-    <string name="website">Веб-сайт</string>
     <string name="download_this_song_video_file_to_your_device">Загрузите эту песню/видеофайл на свое устройство</string>
     <string name="kill_service_on_exit">Убить сервис при выходе</string>
     <string name="kill_service_on_exit_description">Остановить воспроизведение при выходе из приложения</string>

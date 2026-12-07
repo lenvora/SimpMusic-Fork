@@ -128,9 +128,6 @@
     <string name="version">संस्करण</string>
     <string name="github">गिट्हब</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="follow_me_on_x">मुझे X पर फ़ॉलो करें</string>
-    <string name="buy_me_a_coffee">मुझे एक कॉफी खरीदें</string>
-    <string name="developer_blog">डेवलपर ब्लॉग</string>
     <string name="paypal">पेयपाल</string>
     <string name="title">शीर्षक</string>
     <string name="album">एल्बम</string>
@@ -346,7 +343,6 @@
     <string name="repeat_off">दोहराना बंद</string>
     <string name="youtube_transcript">YouTube ट्रांसक्रिप्ट</string>
     <string name="user_interface">इंटरफ़ेस</string>
-    <string name="donation">यदि आपको मेरा काम पसंद है, तो मुझे एक कॉफी दें</string>
     <string name="relax">आराम</string>
     <string name="sleep">नींद</string>
     <string name="energize">ऊर्जावान</string>
@@ -401,8 +397,6 @@
     <string name="give_a_star">एक सितारा दें</string>
     <string name="enjoying_simpmusic">सिम्पम्यूजिक का आनंद ले रहे हैं</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">यदि आपको सिम्पम्यूजिक का उपयोग करना अच्छा लगता है, तो गिटहब पर सिम्पम्यूजिक को स्टार करें या समीक्षा लिखें</string>
-    <string name="if_you_love_my_work_consider">"अगर आपको मेरा काम पसंद आए, तो "</string>
-    <string name="buying_me_a_coffee">मुझे एक कॉफ़ी देकर समर्थन करें।</string>
     <string name="fade_audio_effect">ऑडियो प्रभाव फीका करें</string>
     <string name="disabled">अक्षम करें</string>
     <string name="fade_audio_effect_duration">फीका ऑडियो प्रभाव अवधि (एमएस) (अक्षम करने के लिए 0 पर सेट करें)</string>
@@ -430,7 +424,6 @@
     <string name="your_youtube_cookie">आपकी यूट्यूब कुकी</string>
     <string name="can_not_be_empty">खाली नहीं हो सकता</string>
     <string name="processing">प्रसंस्करण</string>
-    <string name="website">वेबसाइट</string>
     <string name="download_this_song_video_file_to_your_device">इस गीत/वीडियो फ़ाइल को अपने डिवाइस पर डाउनलोड करें</string>
     <string name="kill_service_on_exit">बाहर निकलने पर सेवा समाप्त करें</string>
     <string name="kill_service_on_exit_description">ऐप से बाहर निकलते समय बैकग्राउंड म्यूजिक प्लेयर बंद करें</string>

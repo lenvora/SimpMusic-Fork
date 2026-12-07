@@ -117,7 +117,6 @@
     <string name="version">Versiya</string>
     <string name="github">Github</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="buy_me_a_coffee">Mənə qəhvə al</string>
     <string name="paypal">PayPal</string>
     <string name="title">Başlıq</string>
     <string name="album">Albom</string>
@@ -322,7 +321,6 @@
     <string name="repeat_off">Təkrarlama Bağlı</string>
     <string name="youtube_transcript">YouTube Transkripsiya</string>
     <string name="user_interface">Cild</string>
-    <string name="donation">İşimi sevirsinizsə, mənə qəhvə verin</string>
     <string name="relax">Dincəl</string>
     <string name="sleep">Yuxu</string>
     <string name="energize">Enerjili</string>

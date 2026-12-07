@@ -122,7 +122,6 @@
     <string name="version">Sürüm</string>
     <string name="github">GitHub</string>
     <string name="maxrave_dev">lenvora</string>
-    <string name="buy_me_a_coffee">Bana bir kahve ısmarla</string>
     <string name="paypal">PayPal</string>
     <string name="title">Başlık</string>
     <string name="custom_order">Özel sipariş</string>
@@ -369,7 +368,6 @@
     <string name="theme_color_wallpaper">Duvar Kağıdı</string>
     <string name="theme_color_custom">Özel</string>
     <string name="custom_color">Özel renk</string>
-    <string name="donation">Eğer işimi seviyorsanız bana bir kahve verin</string>
     <string name="relax">Rahatlama</string>
     <string name="sleep">Uyku</string>
     <string name="energize">Enerjik</string>
@@ -433,8 +431,6 @@
     <string name="give_a_star">Yıldız bırak</string>
     <string name="enjoying_simpmusic">SimplyMusic'in keyfini çıkarın</string>
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">SimplyMusic'i kullanmaktan hoşlanıyorsanız, GitHub'da SimplyMusic'i yıldızlayın veya</string>
-    <string name="if_you_love_my_work_consider">"Eğer çalışmalarımı seviyorsanız"</string>
-    <string name="buying_me_a_coffee">bana bir kavhe ısmarla.</string>
     <string name="fade_audio_effect">Ses efektini soldur</string>
     <string name="disabled">Kapalı</string>
     <string name="fade_audio_effect_duration">Solma ses efekti süresi (ms) (Devre dışı bırakmak için 0 olarak ayarlayın)</string>
@@ -463,7 +459,6 @@
     <string name="your_discord_token">Discord jetonunuz</string>
     <string name="can_not_be_empty">Boş olamaz</string>
     <string name="processing">İşleme</string>
-    <string name="website">Website</string>
     <string name="download_this_song_video_file_to_your_device">Bu şarkıyı/video dosyasını cihazınıza indirin</string>
     <string name="kill_service_on_exit">Çıkınca hizmeti sonlandır</string>
     <string name="kill_service_on_exit_description">Uygulama kapatılırsa arka plan müzik çalarını durdur</string>
