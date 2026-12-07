@@ -183,6 +183,9 @@ compose.desktop {
 
         nativeDistributions {
             appResourcesRootDir = rootDir.resolve("mpv-natives/")
+            vendor = "lenvora"
+            description = "SimplyMusic - FOSS YouTube Music client for desktop"
+            copyright = "© 2026 lenvora"
             val listTarget = mutableListOf<TargetFormat>()
             if (org.gradle.internal.os.OperatingSystem
                     .current()
@@ -193,12 +196,12 @@ compose.desktop {
                 )
             } else {
                 listTarget.addAll(
-                    listOf(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.AppImage),
+                    listOf(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.AppImage, TargetFormat.Deb),
                 )
             }
             targetFormats(*listTarget.toTypedArray())
             modules("jdk.unsupported")
-            packageName = "SimpMusic"
+            packageName = "SimplyMusic"
             macOS {
                 val formatedDate =
                     Instant.now().let {
