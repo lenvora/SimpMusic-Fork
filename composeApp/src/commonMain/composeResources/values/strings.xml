@@ -1172,5 +1172,5 @@
     <string name="app_icon_logo_4">Logo 4</string>
     <string name="app_icon_close_warning">Changing the app icon will close your app. Open it again from the new icon. Are you sure?</string>
     <string name="simplymusic_chart">SimplyMusic Chart</string>
-    <string name="simplymusic_chart_note">Opens SimpMusic\'s chart</string>
+    <string name="simplymusic_chart_note">Opens SimpMusic’s chart</string>
 </resources>
