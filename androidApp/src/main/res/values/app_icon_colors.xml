@@ -3,7 +3,10 @@
     <!-- Backgrounds of the selectable app icons: the ground each piece of artwork is drawn on. -->
     <color name="ic_launcher_amblem_background">#121118</color>
     <color name="ic_launcher_logo1_background">#F3EDFF</color>
+    <color name="ic_launcher_logo1_dark_background">#0D0A14</color>
     <color name="ic_launcher_logo2_background">#EAF1FB</color>
+    <color name="ic_launcher_logo2_dark_background">#070C16</color>
     <color name="ic_launcher_logo3_background">#F1ECFF</color>
+    <color name="ic_launcher_logo3_dark_background">#0B0912</color>
     <color name="ic_launcher_logo4_background">#5B21B6</color>
 </resources>

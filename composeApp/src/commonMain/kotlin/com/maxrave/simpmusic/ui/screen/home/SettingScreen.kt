@@ -224,14 +224,26 @@ import simpmusic.composeapp.generated.resources.app_icon_amblem
 import simpmusic.composeapp.generated.resources.app_icon_close_warning
 import simpmusic.composeapp.generated.resources.app_icon_default
 import simpmusic.composeapp.generated.resources.app_icon_logo_1
+import simpmusic.composeapp.generated.resources.app_icon_logo_1_clear
+import simpmusic.composeapp.generated.resources.app_icon_logo_1_dark
 import simpmusic.composeapp.generated.resources.app_icon_logo_2
+import simpmusic.composeapp.generated.resources.app_icon_logo_2_clear
+import simpmusic.composeapp.generated.resources.app_icon_logo_2_dark
 import simpmusic.composeapp.generated.resources.app_icon_logo_3
+import simpmusic.composeapp.generated.resources.app_icon_logo_3_clear
+import simpmusic.composeapp.generated.resources.app_icon_logo_3_dark
 import simpmusic.composeapp.generated.resources.app_icon_logo_4
 import simpmusic.composeapp.generated.resources.app_icon_option_amblem
 import simpmusic.composeapp.generated.resources.app_icon_option_default
 import simpmusic.composeapp.generated.resources.app_icon_option_logo1
+import simpmusic.composeapp.generated.resources.app_icon_option_logo1_clear
+import simpmusic.composeapp.generated.resources.app_icon_option_logo1_dark
 import simpmusic.composeapp.generated.resources.app_icon_option_logo2
+import simpmusic.composeapp.generated.resources.app_icon_option_logo2_clear
+import simpmusic.composeapp.generated.resources.app_icon_option_logo2_dark
 import simpmusic.composeapp.generated.resources.app_icon_option_logo3
+import simpmusic.composeapp.generated.resources.app_icon_option_logo3_clear
+import simpmusic.composeapp.generated.resources.app_icon_option_logo3_dark
 import simpmusic.composeapp.generated.resources.app_icon_option_logo4
 import simpmusic.composeapp.generated.resources.app_icon_title
 import simpmusic.composeapp.generated.resources.app_log
@@ -915,8 +927,14 @@ fun SettingScreen(
                                     Triple(AppIconStyle.DEFAULT, stringResource(Res.string.app_icon_default), Res.drawable.app_icon_option_default),
                                     Triple(AppIconStyle.AMBLEM, stringResource(Res.string.app_icon_amblem), Res.drawable.app_icon_option_amblem),
                                     Triple(AppIconStyle.LOGO1, stringResource(Res.string.app_icon_logo_1), Res.drawable.app_icon_option_logo1),
+                                    Triple(AppIconStyle.LOGO1_DARK, stringResource(Res.string.app_icon_logo_1_dark), Res.drawable.app_icon_option_logo1_dark),
+                                    Triple(AppIconStyle.LOGO1_CLEAR, stringResource(Res.string.app_icon_logo_1_clear), Res.drawable.app_icon_option_logo1_clear),
                                     Triple(AppIconStyle.LOGO2, stringResource(Res.string.app_icon_logo_2), Res.drawable.app_icon_option_logo2),
+                                    Triple(AppIconStyle.LOGO2_DARK, stringResource(Res.string.app_icon_logo_2_dark), Res.drawable.app_icon_option_logo2_dark),
+                                    Triple(AppIconStyle.LOGO2_CLEAR, stringResource(Res.string.app_icon_logo_2_clear), Res.drawable.app_icon_option_logo2_clear),
                                     Triple(AppIconStyle.LOGO3, stringResource(Res.string.app_icon_logo_3), Res.drawable.app_icon_option_logo3),
+                                    Triple(AppIconStyle.LOGO3_DARK, stringResource(Res.string.app_icon_logo_3_dark), Res.drawable.app_icon_option_logo3_dark),
+                                    Triple(AppIconStyle.LOGO3_CLEAR, stringResource(Res.string.app_icon_logo_3_clear), Res.drawable.app_icon_option_logo3_clear),
                                     Triple(AppIconStyle.LOGO4, stringResource(Res.string.app_icon_logo_4), Res.drawable.app_icon_option_logo4),
                                 )
                             SettingItem(
@@ -3398,7 +3416,7 @@ fun SettingScreen(
                             }
                             Row(
                                 Modifier
-                                    .padding(vertical = 4.dp)
+                                    .padding(vertical = 6.dp)
                                     .clickable {
                                         onSelect.invoke()
                                     }.fillMaxWidth(),
@@ -3415,7 +3433,7 @@ fun SettingScreen(
                                     Image(
                                         painter = painterResource(icon),
                                         contentDescription = null,
-                                        modifier = Modifier.size(40.dp),
+                                        modifier = Modifier.size(44.dp),
                                     )
                                     Spacer(Modifier.width(12.dp))
                                 }
