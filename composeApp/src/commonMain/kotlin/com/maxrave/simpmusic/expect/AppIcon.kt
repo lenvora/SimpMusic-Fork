@@ -14,6 +14,9 @@ enum class AppIconStyle {
     LOGO3_DARK,
     LOGO3_CLEAR,
     LOGO4,
+    PINKY,
+    PINKY_DARK,
+    PINKY_CLEAR,
 }
 
 /** The launcher icon in use, or null where the app cannot change it (Desktop), which hides the setting. */

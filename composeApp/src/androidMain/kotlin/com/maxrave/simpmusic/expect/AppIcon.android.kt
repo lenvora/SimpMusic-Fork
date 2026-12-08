@@ -26,6 +26,9 @@ private fun AppIconStyle.component(context: Context): ComponentName {
             AppIconStyle.LOGO3_DARK -> "com.maxrave.simpmusic.AppIconLogo3Dark"
             AppIconStyle.LOGO3_CLEAR -> "com.maxrave.simpmusic.AppIconLogo3Clear"
             AppIconStyle.LOGO4 -> "com.maxrave.simpmusic.AppIconLogo4"
+            AppIconStyle.PINKY -> "com.maxrave.simpmusic.AppIconPinky"
+            AppIconStyle.PINKY_DARK -> "com.maxrave.simpmusic.AppIconPinkyDark"
+            AppIconStyle.PINKY_CLEAR -> "com.maxrave.simpmusic.AppIconPinkyClear"
         }
     return ComponentName(context, name)
 }

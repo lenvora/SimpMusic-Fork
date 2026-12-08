@@ -233,6 +233,9 @@ import simpmusic.composeapp.generated.resources.app_icon_logo_3
 import simpmusic.composeapp.generated.resources.app_icon_logo_3_clear
 import simpmusic.composeapp.generated.resources.app_icon_logo_3_dark
 import simpmusic.composeapp.generated.resources.app_icon_logo_4
+import simpmusic.composeapp.generated.resources.app_icon_pinky
+import simpmusic.composeapp.generated.resources.app_icon_pinky_clear
+import simpmusic.composeapp.generated.resources.app_icon_pinky_dark
 import simpmusic.composeapp.generated.resources.app_icon_option_amblem
 import simpmusic.composeapp.generated.resources.app_icon_option_default
 import simpmusic.composeapp.generated.resources.app_icon_option_logo1
@@ -245,6 +248,9 @@ import simpmusic.composeapp.generated.resources.app_icon_option_logo3
 import simpmusic.composeapp.generated.resources.app_icon_option_logo3_clear
 import simpmusic.composeapp.generated.resources.app_icon_option_logo3_dark
 import simpmusic.composeapp.generated.resources.app_icon_option_logo4
+import simpmusic.composeapp.generated.resources.app_icon_option_pinky
+import simpmusic.composeapp.generated.resources.app_icon_option_pinky_clear
+import simpmusic.composeapp.generated.resources.app_icon_option_pinky_dark
 import simpmusic.composeapp.generated.resources.app_icon_title
 import simpmusic.composeapp.generated.resources.app_log
 import simpmusic.composeapp.generated.resources.app_log_description
@@ -936,6 +942,9 @@ fun SettingScreen(
                                     Triple(AppIconStyle.LOGO3_DARK, stringResource(Res.string.app_icon_logo_3_dark), Res.drawable.app_icon_option_logo3_dark),
                                     Triple(AppIconStyle.LOGO3_CLEAR, stringResource(Res.string.app_icon_logo_3_clear), Res.drawable.app_icon_option_logo3_clear),
                                     Triple(AppIconStyle.LOGO4, stringResource(Res.string.app_icon_logo_4), Res.drawable.app_icon_option_logo4),
+                                    Triple(AppIconStyle.PINKY, stringResource(Res.string.app_icon_pinky), Res.drawable.app_icon_option_pinky),
+                                    Triple(AppIconStyle.PINKY_DARK, stringResource(Res.string.app_icon_pinky_dark), Res.drawable.app_icon_option_pinky_dark),
+                                    Triple(AppIconStyle.PINKY_CLEAR, stringResource(Res.string.app_icon_pinky_clear), Res.drawable.app_icon_option_pinky_clear),
                                 )
                             SettingItem(
                                 title = stringResource(Res.string.app_icon_title),

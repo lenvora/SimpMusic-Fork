@@ -9,4 +9,6 @@
     <color name="ic_launcher_logo3_background">#F1ECFF</color>
     <color name="ic_launcher_logo3_dark_background">#0B0912</color>
     <color name="ic_launcher_logo4_background">#5B21B6</color>
+    <color name="ic_launcher_pinky_background">#FDEEF3</color>
+    <color name="ic_launcher_pinky_dark_background">#12080C</color>
 </resources>

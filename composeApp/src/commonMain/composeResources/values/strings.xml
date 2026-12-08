@@ -1176,6 +1176,9 @@
     <string name="app_icon_logo_3_dark">Aurora Dark</string>
     <string name="app_icon_logo_3_clear">Aurora Clear</string>
     <string name="app_icon_logo_4">Pearl</string>
+    <string name="app_icon_pinky">Pinky</string>
+    <string name="app_icon_pinky_dark">Pinky Dark</string>
+    <string name="app_icon_pinky_clear">Pinky Clear</string>
     <string name="app_icon_close_warning">Changing the app icon will close your app. Open it again from the new icon. Are you sure?</string>
     <string name="simplymusic_chart">SimplyMusic Chart</string>
     <string name="simplymusic_chart_note">Opens SimpMusic’s chart</string>
