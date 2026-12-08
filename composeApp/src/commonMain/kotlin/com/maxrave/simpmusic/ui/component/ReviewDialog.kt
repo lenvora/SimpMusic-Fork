@@ -62,7 +62,7 @@ fun ReviewDialog(
             }
         },
         icon = {
-            Icon(painterResource(Res.drawable.mono), "App Icon")
+            Icon(painterResource(Res.drawable.amblem), "App Icon")
         },
         title = {
             Text(

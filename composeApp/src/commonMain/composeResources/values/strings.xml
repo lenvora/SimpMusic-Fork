@@ -1055,22 +1055,6 @@
     <string name="taste_share_title">Share your music taste</string>
     <string name="taste_card_title">My music taste</string>
     <string name="taste_card_subtitle">12 months on SimplyMusic</string>
-    <string name="receipt_open">Listening receipt</string>
-    <string name="receipt_share_title">Share your receipt</string>
-    <string name="receipt_order">Order #%1$s for %2$s</string>
-    <string name="receipt_order_anonymous">Order #%1$s</string>
-    <string name="receipt_date">%1$s, %2$s %3$s, %4$s</string>
-    <string name="receipt_qty">Qty</string>
-    <string name="receipt_item">Item</string>
-    <string name="receipt_amount">Amt</string>
-    <string name="receipt_item_count">Item count:</string>
-    <string name="receipt_total">Total:</string>
-    <string name="receipt_card">Card #: **** **** **** %1$s</string>
-    <string name="receipt_auth_code">Auth code: %1$s</string>
-    <string name="receipt_cardholder">Cardholder: %1$s</string>
-    <string name="receipt_thanks">Thank you for listening!</string>
-    <string name="receipt_entry_title">Your listening receipt</string>
-    <string name="receipt_entry_subtitle">%1$s, printed and ready to share.</string>
     <string name="move_to_play_next">Move to play next</string>
     <string name="custom_base_url">Custom Base URL</string>
     <string name="base_url">Base URL</string>
@@ -1179,4 +1163,14 @@
     <string name="soundcloud_play_count_info">%1$s - song info</string>
     <string name="replay_mix">Replay Mix</string>
     <string name="replay_mix_subtitle">Your most played lately · updated daily</string>
+    <string name="app_icon_title">App icon</string>
+    <string name="app_icon_default">Default</string>
+    <string name="app_icon_amblem">Amblem</string>
+    <string name="app_icon_logo_1">Logo 1</string>
+    <string name="app_icon_logo_2">Logo 2</string>
+    <string name="app_icon_logo_3">Logo 3</string>
+    <string name="app_icon_logo_4">Logo 4</string>
+    <string name="app_icon_close_warning">Changing the app icon will close your app. Open it again from the new icon. Are you sure?</string>
+    <string name="simplymusic_chart">SimplyMusic Chart</string>
+    <string name="simplymusic_chart_note">Opens SimpMusic\'s chart</string>
 </resources>

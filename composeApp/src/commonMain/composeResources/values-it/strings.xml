@@ -789,12 +789,6 @@
     <string name="taste_regenerate">Rigenera</string>
     <string name="taste_share_title">Condividi i tuoi gusti musicali</string>
     <string name="taste_card_subtitle">12 mesi su SimplyMusic</string>
-    <string name="receipt_qty">Qtà</string>
-    <string name="receipt_total">Totale:</string>
-    <string name="receipt_card">Carta #: **** **** **** %1$s</string>
-    <string name="receipt_auth_code">Codice di autenticazione: %1$s</string>
-    <string name="receipt_cardholder">Titolare della carta: %1$s</string>
-    <string name="receipt_thanks">Grazie per l'ascolto!</string>
     <string name="custom_headers">Intestazioni personalizzate</string>
     <string name="configured">Configurato</string>
     <string name="not_set">Non impostato</string>

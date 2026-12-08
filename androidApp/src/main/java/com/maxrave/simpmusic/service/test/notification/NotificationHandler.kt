@@ -77,7 +77,7 @@ object NotificationHandler {
         val builder =
             NotificationCompat
                 .Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.drawable.mono)
+                .setSmallIcon(R.drawable.amblem)
                 .setContentTitle(noti.name)
                 .setContentText(
                     if (noti.single.isNotEmpty()) {
@@ -170,7 +170,7 @@ object NotificationHandler {
         val builder =
             NotificationCompat
                 .Builder(context, BLOG_CHANNEL_ID)
-                .setSmallIcon(R.drawable.mono)
+                .setSmallIcon(R.drawable.amblem)
                 .setContentTitle(title)
                 .setContentText(text)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(text))

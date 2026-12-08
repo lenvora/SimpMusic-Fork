@@ -110,7 +110,6 @@ import com.maxrave.simpmusic.ui.component.selection.SongSelectionTopAppBar
 import com.maxrave.simpmusic.ui.component.selection.rememberSongSelectionState
 import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
 import com.maxrave.simpmusic.ui.icon.KeyboardArrowDown
-import com.maxrave.simpmusic.ui.icon.ReceiptLong
 import com.maxrave.simpmusic.ui.icon.SimpIcons
 import com.maxrave.simpmusic.ui.navigation.destination.home.WrappedDestination
 import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
@@ -133,7 +132,6 @@ import simpmusic.composeapp.generated.resources.Res
 import simpmusic.composeapp.generated.resources.artists
 import simpmusic.composeapp.generated.resources.date_range
 import simpmusic.composeapp.generated.resources.last_30_days
-import simpmusic.composeapp.generated.resources.receipt_open
 import simpmusic.composeapp.generated.resources.last_7_days
 import simpmusic.composeapp.generated.resources.last_90_days
 import simpmusic.composeapp.generated.resources.listened_time
@@ -187,10 +185,6 @@ fun AnalyticsScreen(
 ) {
     val screenSizeInfo = getScreenSizeInfo()
     val uiState by analyticsViewModel.analyticsUIState.collectAsStateWithLifecycle()
-    val accountName by analyticsViewModel.accountName.collectAsStateWithLifecycle()
-    var showReceipt by rememberSaveable { mutableStateOf(false) }
-    // The receipt has something to print once the period's top tracks and its totals are both in.
-    val receiptReady = uiState.topTracks.data?.isNotEmpty() == true && uiState.stats.data != null
     // Held only to decide whether the Wrapped banner has anything to point at. The entry needs
     // this year's own figures to say what is waiting, so there is no cheaper question to ask —
     // and the banner must be absent, not empty, when the year is too thin to fill a reel.
@@ -344,31 +338,20 @@ fun AnalyticsScreen(
             }
 
             // Declared outside `item` on purpose: an item that renders nothing is still an item,
-            // and the list's 32dp SECTION_GAP would leave a hole where no banner is shown. The two
-            // banners share ONE item so they sit 12dp apart as a pair, not a section gap apart.
+            // and the list's 32dp SECTION_GAP would leave a hole where no banner is shown.
             val wrappedReady = wrappedState as? WrappedUiState.Ready
-            if (receiptReady || wrappedReady != null) {
+            if (wrappedReady != null) {
                 item {
                     Column(
                         modifier =
                             Modifier.padding(
                                 horizontal = if (isPortrait) CONTENT_INSET else LANDSCAPE_GUTTER + CONTENT_INSET,
                             ),
-                        verticalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
-                        if (receiptReady) {
-                            ReceiptEntryCard(
-                                uiState = uiState,
-                                accountName = accountName,
-                                onClick = { showReceipt = true },
-                            )
-                        }
-                        wrappedReady?.let { ready ->
-                            WrappedEntryCard(
-                                wrapped = ready.wrapped,
-                                onClick = { navController.navigate(WrappedDestination) },
-                            )
-                        }
+                        WrappedEntryCard(
+                            wrapped = wrappedReady.wrapped,
+                            onClick = { navController.navigate(WrappedDestination) },
+                        )
                     }
                 }
             }
@@ -488,42 +471,16 @@ fun AnalyticsScreen(
             navController.navigateUp()
         }
 
-        // The receipt button shares the pill's row instead of taking a corner of its own, so the pill
-        // keeps its place and the button appears beside it once there is a list to print.
-        Row(
+        DayRangePill(
+            uiState = uiState,
+            backdrop = headerBackdrop,
+            onPick = { analyticsViewModel.setDayRange(it) },
             modifier =
                 Modifier
                     .align(Alignment.TopEnd)
                     .windowInsetsPadding(WindowInsets.statusBars)
                     .padding(end = pillGutter, top = 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            if (receiptReady) {
-                val receiptLabel = stringResource(Res.string.receipt_open)
-                LiquidGlassIconButton(
-                    backdrop = headerBackdrop,
-                    imageVector = SimpIcons.ReceiptLong,
-                    highlight = Highlight(width = 1.dp),
-                    modifier = Modifier.size(48.dp).semantics { contentDescription = receiptLabel },
-                ) {
-                    showReceipt = true
-                }
-            }
-            DayRangePill(
-                uiState = uiState,
-                backdrop = headerBackdrop,
-                onPick = { analyticsViewModel.setDayRange(it) },
-            )
-        }
-
-        if (showReceipt) {
-            ShareReceiptSheet(
-                uiState = uiState,
-                accountName = accountName,
-                seedColor = pageBackground,
-                onDismiss = { showReceipt = false },
-            )
-        }
+        )
     }
 }
 

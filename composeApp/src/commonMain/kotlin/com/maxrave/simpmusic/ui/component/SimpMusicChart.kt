@@ -4,6 +4,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -19,6 +20,10 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
+import org.jetbrains.compose.resources.stringResource
+import simpmusic.composeapp.generated.resources.Res
+import simpmusic.composeapp.generated.resources.simplymusic_chart
+import simpmusic.composeapp.generated.resources.simplymusic_chart_note
 
 @Composable
 fun SimpMusicChartButton(
@@ -51,12 +56,20 @@ fun SimpMusicChartButton(
             )
 
             // Text
-            Text(
-                text = "Introducing SimpMusic Chart",
-                fontSize = 13.sp,
-                color = labelColor,
-                fontWeight = FontWeight.Normal
-            )
+            Column {
+                Text(
+                    text = stringResource(Res.string.simplymusic_chart),
+                    fontSize = 13.sp,
+                    color = labelColor,
+                    fontWeight = FontWeight.Normal
+                )
+                Text(
+                    text = stringResource(Res.string.simplymusic_chart_note),
+                    fontSize = 10.sp,
+                    color = labelColor.copy(alpha = 0.7f),
+                    fontWeight = FontWeight.Normal
+                )
+            }
         }
     }
 }

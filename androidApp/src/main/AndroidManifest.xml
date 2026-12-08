@@ -95,7 +95,7 @@
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.intent.action.MUSIC_PLAYER" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
+                <!-- No LAUNCHER here: the launcher entry is whichever AppIcon alias below is enabled. -->
                 <category android:name="android.intent.category.APP_MUSIC" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -207,6 +207,102 @@
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
+
+        <!-- Selectable app icons (Settings > User interface > App icon): exactly one alias is enabled
+             and it is the launcher entry; the app switches them with PackageManager.setComponentEnabledSetting.
+             These names can never change after a release, or an installed copy is left pointing at a
+             component that is gone. Static shortcuts belong to the launcher activity, so each alias
+             carries them. -->
+        <activity-alias
+            android:name=".AppIconDefault"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".AppIconAmblem"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_amblem"
+            android:roundIcon="@mipmap/ic_launcher_amblem"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".AppIconLogo1"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_logo1"
+            android:roundIcon="@mipmap/ic_launcher_logo1"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".AppIconLogo2"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_logo2"
+            android:roundIcon="@mipmap/ic_launcher_logo2"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".AppIconLogo3"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_logo3"
+            android:roundIcon="@mipmap/ic_launcher_logo3"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".AppIconLogo4"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_logo4"
+            android:roundIcon="@mipmap/ic_launcher_logo4"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity-alias>
 
         <provider
             android:name="androidx.startup.InitializationProvider"

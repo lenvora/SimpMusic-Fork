@@ -16,7 +16,7 @@ import simpmusic.composeapp.generated.resources.Res
 import simpmusic.composeapp.generated.resources.blog_promo_message
 import simpmusic.composeapp.generated.resources.blog_promo_title
 import simpmusic.composeapp.generated.resources.later
-import simpmusic.composeapp.generated.resources.mono
+import simpmusic.composeapp.generated.resources.amblem
 import simpmusic.composeapp.generated.resources.visit_blog
 
 @Composable
@@ -57,7 +57,7 @@ fun BlogPromoDialog(
             }
         },
         icon = {
-            Icon(painterResource(Res.drawable.mono), "App Icon")
+            Icon(painterResource(Res.drawable.amblem), "App Icon")
         },
         title = {
             Text(

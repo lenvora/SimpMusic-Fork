@@ -113,6 +113,9 @@ import com.maxrave.domain.repository.ImportProgress
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.logger.Logger
 import com.maxrave.simpmusic.Platform
+import com.maxrave.simpmusic.expect.AppIconStyle
+import com.maxrave.simpmusic.expect.currentAppIcon
+import com.maxrave.simpmusic.expect.setAppIcon
 import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
 import com.maxrave.simpmusic.expect.ui.LibrarySyncDialog
 import com.maxrave.simpmusic.expect.ui.LoginSyncDialog
@@ -217,6 +220,20 @@ import androidx.compose.ui.text.style.TextOverflow
 import simpmusic.composeapp.generated.resources.ai_model_id_required
 import simpmusic.composeapp.generated.resources.ai_provider
 import simpmusic.composeapp.generated.resources.anonymous
+import simpmusic.composeapp.generated.resources.app_icon_amblem
+import simpmusic.composeapp.generated.resources.app_icon_close_warning
+import simpmusic.composeapp.generated.resources.app_icon_default
+import simpmusic.composeapp.generated.resources.app_icon_logo_1
+import simpmusic.composeapp.generated.resources.app_icon_logo_2
+import simpmusic.composeapp.generated.resources.app_icon_logo_3
+import simpmusic.composeapp.generated.resources.app_icon_logo_4
+import simpmusic.composeapp.generated.resources.app_icon_option_amblem
+import simpmusic.composeapp.generated.resources.app_icon_option_default
+import simpmusic.composeapp.generated.resources.app_icon_option_logo1
+import simpmusic.composeapp.generated.resources.app_icon_option_logo2
+import simpmusic.composeapp.generated.resources.app_icon_option_logo3
+import simpmusic.composeapp.generated.resources.app_icon_option_logo4
+import simpmusic.composeapp.generated.resources.app_icon_title
 import simpmusic.composeapp.generated.resources.app_log
 import simpmusic.composeapp.generated.resources.app_log_description
 import simpmusic.composeapp.generated.resources.app_name
@@ -889,6 +906,58 @@ fun SettingScreen(
                                 )
                             },
                         )
+                        // Android only: the launcher entry is an activity-alias the app switches, and
+                        // Desktop keeps its packaged icon, so there currentAppIcon() is null and the row is gone.
+                        val appIcon = remember { currentAppIcon() }
+                        appIcon?.let { current ->
+                            val appIconOptions =
+                                listOf(
+                                    Triple(AppIconStyle.DEFAULT, stringResource(Res.string.app_icon_default), Res.drawable.app_icon_option_default),
+                                    Triple(AppIconStyle.AMBLEM, stringResource(Res.string.app_icon_amblem), Res.drawable.app_icon_option_amblem),
+                                    Triple(AppIconStyle.LOGO1, stringResource(Res.string.app_icon_logo_1), Res.drawable.app_icon_option_logo1),
+                                    Triple(AppIconStyle.LOGO2, stringResource(Res.string.app_icon_logo_2), Res.drawable.app_icon_option_logo2),
+                                    Triple(AppIconStyle.LOGO3, stringResource(Res.string.app_icon_logo_3), Res.drawable.app_icon_option_logo3),
+                                    Triple(AppIconStyle.LOGO4, stringResource(Res.string.app_icon_logo_4), Res.drawable.app_icon_option_logo4),
+                                )
+                            SettingItem(
+                                title = stringResource(Res.string.app_icon_title),
+                                subtitle = appIconOptions.firstOrNull { it.first == current }?.second ?: "",
+                                onClick = {
+                                    viewModel.setAlertData(
+                                        SettingAlertState(
+                                            title = runBlocking { getString(Res.string.app_icon_title) },
+                                            selectOne =
+                                                SettingAlertState.SelectData(
+                                                    listSelect = appIconOptions.map { (it.first == current) to it.second },
+                                                    icons = appIconOptions.map { it.third },
+                                                ),
+                                            confirm =
+                                                runBlocking { getString(Res.string.change) } to { state ->
+                                                    val selected = state.selectOne?.getSelected()
+                                                    appIconOptions.firstOrNull { it.second == selected }?.first?.let { style ->
+                                                        if (style != current) {
+                                                            // The switch closes the app, so ask first, as a language change does.
+                                                            viewModel.setBasicAlertData(
+                                                                SettingBasicAlertState(
+                                                                    title = runBlocking { getString(Res.string.warning) },
+                                                                    message = runBlocking { getString(Res.string.app_icon_close_warning) },
+                                                                    confirm =
+                                                                        runBlocking { getString(Res.string.change) } to {
+                                                                            viewModel.setBasicAlertData(null)
+                                                                            setAppIcon(style)
+                                                                        },
+                                                                    dismiss = runBlocking { getString(Res.string.cancel) },
+                                                                ),
+                                                            )
+                                                        }
+                                                    }
+                                                },
+                                            dismiss = runBlocking { getString(Res.string.cancel) },
+                                        ),
+                                    )
+                                },
+                            )
+                        }
                         // Hidden outright below Android 12 rather than offered with one option: the Apple
                         // Music treatment IS the blur, and Modifier.blur is a documented no-op there, so
                         // the choice would be between Classic and a broken-looking Classic.
